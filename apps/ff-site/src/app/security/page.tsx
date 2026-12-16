@@ -52,6 +52,26 @@ export default async function Security() {
         image={graphicsData.security2}
       />
 
+      <PageSection
+        kicker="Post-Quantum Readiness"
+        title="Filecoin’s Plan for Quantum Safety"
+        image={graphicsData.security3}
+        description={[
+          'The Filecoin network is moving to post-quantum cryptography, with a goal of full post-quantum readiness by the end of 2027. The migration runs in three phases: post-quantum accounts and signatures (early 2027), hash-based consensus and storage proofs (late 2027), and retirement of legacy signature schemes (end of 2027). A detailed roadmap will be published in January 2027.',
+          'Filecoin Foundation is part of the Filecoin Post-Quantum Migration Team, alongside FilOz, ChainSafe, drand, and other ecosystem contributors. The Filecoin Improvement Proposals (FIPs) for each phase are being scoped in the open on GitHub. There is no known practical quantum attack against Filecoin today, and holders and storage providers do not need to take any action yet.',
+        ]}
+        cta={[
+          {
+            href: FILECOIN_FOUNDATION_URLS.security.postQuantum.blogPost,
+            text: 'Read the Plan',
+          },
+          {
+            href: FILECOIN_FOUNDATION_URLS.security.postQuantum.fipDiscussion,
+            text: 'Join the FIP Discussion',
+          },
+        ]}
+      />
+
       <PageSection kicker="Secure Your Project" title="Developer Support">
         <CardGrid as="ul" cols="smTwo">
           {developerSupportData.map((card) => {
