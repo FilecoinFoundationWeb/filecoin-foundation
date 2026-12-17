@@ -127,6 +127,13 @@ const FILECOIN_FOUNDATION_URLS = {
       filecoinEVMCompatibility:
         'https://docs.filecoin.io/smart-contracts/filecoin-evm-runtime/difference-with-ethereum',
     },
+    postQuantum: {
+      blogPost: 'https://filecoin.io/blog/filecoins-plan-for-quantum-safety',
+      fipDiscussion:
+        'https://github.com/filecoin-project/FIPs/discussions/1331',
+      implementersSlack:
+        'https://filecoinproject.slack.com/archives/C05P37R9KQD',
+    },
   },
   social: {
     bluesky: {
