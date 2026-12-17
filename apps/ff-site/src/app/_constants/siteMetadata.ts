@@ -131,6 +131,8 @@ const FILECOIN_FOUNDATION_URLS = {
       blogPost: 'https://filecoin.io/blog/filecoins-plan-for-quantum-safety',
       fipDiscussion:
         'https://github.com/filecoin-project/FIPs/discussions/1331',
+      implementersSlack:
+        'https://filecoinproject.slack.com/archives/C05P37R9KQD',
     },
   },
   social: {

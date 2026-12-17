@@ -23,6 +23,7 @@ type PageSectionProps = {
   kicker: SectionDividerProps['title']
   title: string
   description?: DescriptionProps['children']
+  body?: React.ReactNode
   image?: StaticImageProps
   cta?: CTAButtonGroupProps['cta']
   children?: React.ReactNode
@@ -32,6 +33,7 @@ export function PageSection({
   kicker,
   title,
   description,
+  body,
   image,
   children,
   cta,
@@ -53,6 +55,8 @@ export function PageSection({
           </Heading>
 
           {description && <DescriptionText>{description}</DescriptionText>}
+
+          {body}
 
           {cta && <CTAButtonGroup cta={cta} />}
         </div>

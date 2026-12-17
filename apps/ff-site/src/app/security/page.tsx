@@ -1,6 +1,7 @@
 import { CardGrid } from '@filecoin-foundation/ui/CardGrid'
 import { PageLayout } from '@filecoin-foundation/ui/PageLayout'
 import { StructuredDataScript } from '@filecoin-foundation/ui/StructuredDataScript'
+import { ExternalTextLink } from '@filecoin-foundation/ui/TextLink/ExternalTextLink'
 
 import { PATHS } from '@/constants/paths'
 import { FILECOIN_FOUNDATION_URLS } from '@/constants/siteMetadata'
@@ -56,10 +57,37 @@ export default async function Security() {
         kicker="Post-Quantum Readiness"
         title="Filecoin’s Plan for Quantum Safety"
         image={graphicsData.security3}
-        description={[
-          'The Filecoin network is moving to post-quantum cryptography, with a goal of full post-quantum readiness by the end of 2027. The migration runs in three phases: post-quantum accounts and signatures (early 2027), hash-based consensus and storage proofs (late 2027), and retirement of legacy signature schemes (end of 2027). A detailed roadmap will be published in January 2027.',
-          'Filecoin Foundation is part of the Filecoin Post-Quantum Migration Team, alongside FilOz, ChainSafe, drand, and other ecosystem contributors. The Filecoin Improvement Proposals (FIPs) for each phase are being scoped in the open on GitHub. There is no known practical quantum attack against Filecoin today, and holders and storage providers do not need to take any action yet.',
-        ]}
+        description="The Filecoin network is moving to post-quantum cryptography, with a goal of full post-quantum readiness by the end of 2027. The migration runs in three phases:"
+        body={
+          <>
+            <ul className="list-disc space-y-1 pl-6">
+              <li>Post-quantum accounts and signatures (early 2027)</li>
+              <li>Hash-based consensus and storage proofs (mid 2027)</li>
+              <li>Retirement of legacy signature schemes (end of 2027)</li>
+            </ul>
+            <p>A detailed roadmap will be published in January 2027.</p>
+            <p>
+              Filecoin Foundation is part of the Filecoin Post-Quantum Migration
+              Team, alongside FilOz, ChainSafe (Forest), the drand team, and
+              other ecosystem contributors. FIP discussions are underway on
+              GitHub. There is no known practical quantum attack against
+              Filecoin today, and holders and storage providers do not need to
+              take any action yet.
+            </p>
+            <p>
+              To contact the migration team, join the{' '}
+              <ExternalTextLink
+                href={
+                  FILECOIN_FOUNDATION_URLS.security.postQuantum
+                    .implementersSlack
+                }
+              >
+                #fil-implementers
+              </ExternalTextLink>{' '}
+              channel on Filecoin Slack.
+            </p>
+          </>
+        }
         cta={[
           {
             href: FILECOIN_FOUNDATION_URLS.security.postQuantum.blogPost,
